@@ -1,0 +1,174 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="zh-CN" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DM-32UV 中文网页写频与刷机工具 · NXDN-P25-DM32</title>
+<meta name="description" content="在浏览器中为宝峰 DM-32UV 刷入中文固件并编辑中文信道、区域与联系人写频文件。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DM32 Web CPS &amp; Flasher">
+<meta property="og:title" content="DM-32UV 中文网页写频与刷机工具 · NXDN-P25-DM32">
+<meta property="og:description" content="在浏览器中为宝峰 DM-32UV 刷入中文固件并编辑中文信道、区域与联系人写频文件。">
+<meta property="og:url" content="https://wyb4112.github.io/dm32-web-cps-zh/zh/">
+<meta property="og:locale" content="zh_CN">
+<meta name="generator" content="site/build_dm32.py (RadioFoundry site generator) e89121e9">
+<link rel="alternate" hreflang="es" href="https://wyb4112.github.io/dm32-web-cps-zh/">
+<link rel="alternate" hreflang="en" href="https://wyb4112.github.io/dm32-web-cps-zh/zh/">
+<link rel="alternate" hreflang="x-default" href="https://wyb4112.github.io/dm32-web-cps-zh/">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../static/img/favicon-lyra.png?v=c5918d4d68" type="image/png" sizes="180x180">
+<link rel="apple-touch-icon" href="../static/img/favicon-lyra.png?v=c5918d4d68">
+<link rel="stylesheet" href="../static/css/tokens.css?v=c5918d4d68">
+<link rel="stylesheet" href="../static/css/site.css?v=6276ed067d">
+<link rel="stylesheet" href="../static/css/station.css?v=38feb0b1f5">
+<script>try{var t=localStorage.getItem("rfoundry-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body class="page-home" data-root="../" data-home="../zh/" data-gl-more="更多">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+	<div class="wrap header-row">
+		<a class="brand" href="../zh/index.html">
+			<img class="brand-avatar" src="../static/img/lyra.png?v=c5918d4d68" alt="" width="36" height="36">
+			<span>DM32 <b>中文写频与刷机工具</b></span>
+		</a>
+		<div class="header-tools">
+			<a class="support-nav" href="#support-project"><span aria-hidden="true">♥</span> <span>支持项目</span></a>
+			<details class="lang-switch"><summary aria-label="Language" title="Language">中文</summary><nav aria-label="Language"><a href="../zh/index.html" aria-current="true" lang="zh" hreflang="zh" data-hint="本站提供简体中文界面与中文信道写频支持。" data-go="切换到简体中文" data-no="不用了">简体中文</a><a href="../en/index.html" lang="en" hreflang="en" data-hint="This site is also in English." data-go="View in English" data-no="No, thanks">English</a><a href="../index.html" lang="es" hreflang="es" data-hint="Este sitio también está en español." data-go="Ver en español" data-no="No, gracias">Español</a></nav></details>
+			<button class="theme-toggle" type="button" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+		</div>
+		<nav id="site-nav" class="site-nav" aria-label="主导航">
+			<a href="../zh/index.html" aria-current="page">首页</a><a href="../zh/flash/index.html">网页刷机</a><a href="../zh/codeplug/index.html">中文写频 (CPS)</a>
+		</nav>
+	</div>
+</header>
+<main id="main">
+<section class="home-hero">
+	<div class="wrap hero-layout">
+		<div class="hero-copy">
+			<p class="eyebrow">BAOFENG  /  DM-32UV</p>
+			<h1>浏览器直连<br><em>刷机与中文写频</em></h1>
+			<p class="lead">内置 20×20 抗锯齿中文固件（支持全数字模式版与 3869 字中文信道名版），直接在浏览器内完成刷机、备份及中文信道写频，所有数据与备份均保存在本机。</p>
+			<div class="actions">
+				<a class="btn btn-primary" href="../zh/flash/index.html">打开网页刷机 <span aria-hidden="true">→</span></a>
+				<a class="btn btn-ghost" href="../zh/codeplug/index.html">中文写频 (CPS)</a>
+				<a class="support-primary" href="https://ko-fi.com/lyraarsgoetia" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">♥</span> Ko-fi 支持原作者</a>
+			</div>
+			<p class="hero-requirements">需要桌面版 Chrome / Edge 浏览器（支持 Web Serial 串口）及写频线。提示：本地请通过 127.0.0.1 或 HTTPS 打开。</p>
+		</div>
+		<figure class="station-art" aria-hidden="true"><span class="signal-field"><i></i><i></i><i></i></span><img src="../static/img/radios/voxel-station.png" width="550" height="420" alt=""></figure>
+	</div>
+</section>
+
+<section class="wrap home-section" aria-labelledby="served-firmware">
+	<div class="release-card">
+		<div>
+			<h2 id="served-firmware"><span class="release-dot" aria-hidden="true"></span>当前集成的本地中文固件</h2>
+			<p class="release-name">NXDN-P25-DM32 <code id="fw-version">2026.12.07-6a459d9f-zh-chname</code></p>
+		</div>
+		<dl class="release-meta">
+			<div><dt>固件体积</dt><dd id="fw-size">893664 B</dd></div>
+			<div><dt>SHA-256</dt><dd><code id="fw-sha256">586273cdb94e093ef637acf104a519c04556c558108a1c260d08599d28633f1c</code></dd></div>
+		</dl>
+		<div class="release-links">
+			<a class="btn" id="fw-image" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.07-6a459d9f.bin" download>下载中文信道名版 .bin <span aria-hidden="true">↓</span></a> <a class="btn btn-quiet" href="../firmware/dm32/rfoundry-dm32-zh-full-2026.12.07-6a459d9f.bin" download>下载全数字版 .bin ↓</a>
+			<div>
+				<a id="fw-manifest" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.07-6a459d9f.json">清单 JSON</a>
+				<a id="fw-notes" href="https://github.com/donttellmeimcute/DM32-nxdn-p25/releases/tag/v2026.12.06-6a459d9f">更新日志</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="wrap home-section" aria-labelledby="tools-title">
+	<h2 id="tools-title">核心工具</h2>
+	<div class="home-tools">
+		<a class="tool-card" href="../zh/flash/index.html">
+			<h3>网页刷机工具</h3>
+			<p>一键刷入或升级本地中文固件（中文信道名版 / 全数字模式版），支持读取原厂声码器、整机备份与恢复。</p>
+			<span class="tool-arrow" aria-hidden="true">→</span>
+		</a>
+		<a class="tool-card" href="../zh/codeplug/index.html">
+			<h3>中文写频编辑器 (CPS)</h3>
+			<p>原生支持 UTF-8 中文信道名、区域名与联系人读写（每项最多 16 字节 / 5 个纯汉字），支持 CSV 导入导出与离线编辑。</p>
+			<span class="tool-arrow" aria-hidden="true">→</span>
+		</a>
+	</div>
+</section>
+
+<section class="wrap creator-wrap" aria-labelledby="support-project">
+  <div class="creator-card">
+    <div class="heart-stage" aria-hidden="true"><span class="heart-shadow"></span><span class="heart-block"></span></div>
+    <div class="creator-copy">
+      <h2 id="support-project" tabindex="-1">开源项目支持</h2>
+      <p>本项目上游固件与网页工具由 RadioFoundry 及 Lyra (XE1POC) 开源维护，本地已做中文化与中文信道名增强适配。</p>
+      <div class="creator-actions">
+        <a class="support-primary" href="https://ko-fi.com/lyraarsgoetia" target="_blank" rel="noopener noreferrer" data-thanks="Was this helpful? Buy me a coffee on Ko-fi"><span aria-hidden="true">♥</span> Buy me a coffee <span aria-hidden="true">↗</span></a>
+        <a class="support-secondary" href="https://boosty.to/lyraarsgoetia" target="_blank" rel="noopener noreferrer">Support me on Boosty <span aria-hidden="true">↗</span></a>
+        <a class="support-secondary" href="https://throne.com/lyraarsgoetia" target="_blank" rel="noopener noreferrer">See gear on Throne <span aria-hidden="true">↗</span></a>
+        <a class="support-secondary" href="https://youtube.com/@ariasgrimoire?si=F1r_N3sRqsizXtdW" target="_blank" rel="noopener noreferrer">YouTube · @ariasgrimoire <span aria-hidden="true">↗</span></a>
+      </div>
+      <section class="kofi-supporters" data-kofi-supporters hidden aria-labelledby="kofi-supporters-title">
+        <h3 id="kofi-supporters-title">支持者列表</h3>
+        <ul role="list"></ul>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="wrap home-section" aria-labelledby="modes-title">
+	<h2 id="modes-title">支持的通信模式</h2>
+	<ul class="mode-list">
+		<li><b>D-STAR</b><span>DV 数字语音</span></li>
+		<li><b>M17</b><span>Codec2 数字语音（全数字版）</span></li>
+		<li><b>YSF</b><span>C4FM 语音（支持 V/D-1、DN、VW）</span></li>
+		<li><b>NXDN</b><span>常规与集群数字语音（全数字版）</span></li>
+		<li><b>P25</b><span>Conventional voice and trunking</span></li>
+		<li><b>DMR</b><span>Digital voice, contacts and talkgroups</span></li>
+		<li><b>FM</b><span>Analog voice</span></li>
+		<li><b>AM</b><span>Airband reception</span></li>
+	</ul>
+</section>
+
+<section class="wrap home-section home-help" aria-label="Flashing and recovery">
+	<div class="setup-card">
+		<h2>DM-32UV update mode</h2>
+		<ol>
+			<li>Switch the radio off and connect the programming cable to the computer.</li>
+			<li>Hold PTT and SK1 while you switch the radio on.</li>
+			<li>A green LED means the radio is in update mode.</li>
+		</ol>
+		<p class="small muted">The flasher tells you what to do with the radio at each step. Usually switching it off and on when asked is enough; update mode is the factory loader&#x27;s fallback route.</p>
+	</div>
+	<div class="setup-card">
+		<h2>Where the AMBE codec comes from</h2>
+		<p class="muted">本页面仅包含不含 AMBE 声码器的开源固件镜像。刷机时浏览器会自动从电台备份中提取原厂声码器（或从你本地选择的宝峰原厂固件文件提取），并在本地浏览器内存中完成合并，全程不上传任何服务器。</p>
+		<p class="notice warn"><strong>提示：</strong>首次刷机前请务必保留刷机工具提供的原厂备份，以便随时恢复原厂固件。</p>
+	</div>
+	<details class="project-credits">
+		<summary>致谢与开源许可</summary>
+		<ul>
+			<li><a href="https://github.com/radiofoundry/radiofoundry">RadioFoundry</a> — the original web flasher and codeplug editor (MIT, The RadioFoundry Authors).</li>
+			<li><a href="https://github.com/tylerwatt12/Open25-DM32">Open25-DM32</a> — the firmware base (GPL-3.0).</li>
+			<li><a href="https://github.com/donttellmeimcute/DM32-nxdn-p25">DM32-nxdn-p25 (lyra XE1POC)</a> — the P25 and NXDN derivative, and this adaptation of the site.</li>
+		</ul>
+	</details>
+</section>
+
+</main>
+<footer class="site-footer">
+	
+	<div class="wrap footer-row">
+		<p>Site MIT (The RadioFoundry Authors) · firmware GPL-3.0-or-later · <a href="https://github.com/donttellmeimcute/DM32-nxdn-p25">固件源码</a> · <a href="https://github.com/donttellmeimcute/dm32-web-cps-flasher">网站源码</a></p>
+		<div class="footer-support">
+			<a href="https://ko-fi.com/lyraarsgoetia" target="_blank" rel="noopener" aria-label="Support lyra XE1POC on Ko-fi: development of the firmware and flasher (opens in a new tab)">Support me on Ko-fi</a>
+			<a href="https://boosty.to/lyraarsgoetia" target="_blank" rel="noopener noreferrer" aria-label="Support me on Boosty (opens in a new tab)">Boosty</a>
+			<a href="https://throne.com/lyraarsgoetia" target="_blank" rel="noopener" aria-label="lyra XE1POC&#x27;s Throne wishlist: gift a radio and get firmware for it (opens in a new tab)">Gift me a radio on Throne</a>
+		</div>
+		<p class="build-stamp"><a href="https://github.com/donttellmeimcute/DM32-nxdn-p25/commits/main">更新记录</a> · NXDN-P25-DM32 2026.12.06-6a459d9f · <time datetime="2026-12-06T21:03Z">2026-12-06 21:03 UTC</time></p>
+	</div>
+</footer>
+<script type="module" src="../static/js/site.js?v=20261118r1"></script>
+</body>
+</html>
