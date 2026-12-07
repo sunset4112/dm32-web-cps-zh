@@ -2,10 +2,10 @@
 
 在线访问（请使用桌面版 Chrome 或 Edge，支持 Web Serial 串口直连）：
 
-- 首页：https://wyb4112.github.io/dm32-web-cps-zh/zh/
-- 中文网页刷机：https://wyb4112.github.io/dm32-web-cps-zh/zh/flash/
-- 中文写频编辑器 (CPS)：https://wyb4112.github.io/dm32-web-cps-zh/zh/codeplug/
-- Windows 离线便携包：[dm32-web-cps-flasher-zh-offline.zip](https://wyb4112.github.io/dm32-web-cps-zh/downloads/dm32-web-cps-flasher-zh-offline.zip)
+- 首页：https://dm32.597373.xyz/zh/
+- 中文网页刷机：https://dm32.597373.xyz/zh/flash/
+- 中文写频编辑器 (CPS)：https://dm32.597373.xyz/zh/codeplug/
+- Windows 离线便携包：[dm32-web-cps-flasher-zh-offline.zip](https://dm32.597373.xyz/downloads/dm32-web-cps-flasher-zh-offline.zip)
 
 ## 当前内置中文固件（不含 AMBE 声码器，刷机时本地浏览器合并）
 
