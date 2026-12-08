@@ -7,13 +7,13 @@
   "git_full": "d571b2344ee7bc42a7fa3ab65135a276ebde53d5",
   "image": {
     "file": "rfoundry-dm32-zh-chname-2026.12.08-d571b234.bin",
-    "size": 897176,
-    "sha256": "1af45fc2ac95f30efb7bbf775e2656ceb380449b43f0093ed559036e385f9400"
+    "size": 897180,
+    "sha256": "ff8a1bfcc56e4eb82bd57d2492c2a434d52afe5829a5de568e536d4ce5108089"
   },
   "ranges": [
     {
       "addr": "0x0300C000",
-      "size": 897176
+      "size": 897180
     }
   ],
   "sectors": [
@@ -37,5 +37,5 @@
   "toolchain": "csky-elf-gcc (GCC) 14.3.0",
   "variant": "zh-chname",
   "off": "USB_SERIAL_REQUEST,VOICE_CAPTURE,ZONE_SHARE,NET_HTTP,NET_HTTP_GZIP,NET_WEBCTL,NET_RIGCTL,NET_APRSIS,NET_USRP,SNMP,SFR,SFR_DUALPATH_RX,SFR_CWID,HOTSPOT_SPLIT,DIAG,BACKLIGHT_TEST,LANG_IT,LANG_FR,LANG_DEFAULT_ES,LANG_DEFAULT_IT,LANG_DEFAULT_FR,VIBRATE,AIR_RAW,SATELLITE_TLE,LANG_ES,NXDN,NXDN_SCRAMBLER,M17,M17_HIFI_DEC,HOTSPOT_M17",
-  "git_time": 1796689985
+  "git_time": 1796727462
 }
