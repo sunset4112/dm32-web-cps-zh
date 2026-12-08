@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="../static/css/site.css?v=6276ed067d">
 <link rel="stylesheet" href="../static/css/station.css?v=38feb0b1f5">
 <script>try{var t=localStorage.getItem("rfoundry-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../static/css/zh-polish.css?v=1">
 </head>
 <body class="page-home" data-root="../" data-home="../zh/" data-gl-more="更多">
 <a class="skip" href="#main">跳到正文</a>
@@ -75,7 +76,7 @@
 			<a class="btn" id="fw-image" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.08-d571b234.bin" download>下载中文信道名版 .bin <span aria-hidden="true">↓</span></a> <a class="btn btn-quiet" href="../firmware/dm32/rfoundry-dm32-zh-full-2026.12.08-d571b234.bin" download>下载全数字版 .bin ↓</a>
 			<div>
 				<a id="fw-manifest" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.08-d571b234.json">清单 JSON</a>
-				<a id="fw-notes" href="https://github.com/donttellmeimcute/DM32-nxdn-p25/releases/tag/v2026.12.06-6a459d9f">更新日志</a>
+				<a id="fw-notes" href="https://github.com/donttellmeimcute/DM32-nxdn-p25/commits/main">更新日志</a>
 			</div>
 		</div>
 	</div>
@@ -104,34 +105,34 @@
 		<li><b>M17</b><span>Codec2 数字语音（全数字版）</span></li>
 		<li><b>YSF</b><span>C4FM 语音（支持 V/D-1、DN、VW）</span></li>
 		<li><b>NXDN</b><span>常规与集群数字语音（全数字版）</span></li>
-		<li><b>P25</b><span>Conventional voice and trunking</span></li>
-		<li><b>DMR</b><span>Digital voice, contacts and talkgroups</span></li>
-		<li><b>FM</b><span>Analog voice</span></li>
-		<li><b>AM</b><span>Airband reception</span></li>
+		<li><b>P25</b><span>常规与集群数字语音</span></li>
+		<li><b>DMR</b><span>数字语音、联系人与通话组</span></li>
+		<li><b>FM</b><span>模拟语音（支持弱台静噪与抗阻塞调优）</span></li>
+		<li><b>AM</b><span>航空波段接收（108–136 MHz）</span></li>
 	</ul>
 </section>
 
 <section class="wrap home-section home-help" aria-label="Flashing and recovery">
 	<div class="setup-card">
-		<h2>DM-32UV update mode</h2>
+		<h2>如何进入 DM-32UV 刷机模式</h2>
 		<ol>
-			<li>Switch the radio off and connect the programming cable to the computer.</li>
-			<li>Hold PTT and SK1 while you switch the radio on.</li>
-			<li>A green LED means the radio is in update mode.</li>
+			<li>关闭对讲机电源，并将写频线连接到电脑。</li>
+			<li>按住 PTT 与上侧键（SK1）的同时打开对讲机电源。</li>
+			<li>绿色指示灯亮起即表示已进入刷机（更新）模式。</li>
 		</ol>
-		<p class="small muted">The flasher tells you what to do with the radio at each step. Usually switching it off and on when asked is enough; update mode is the factory loader&#x27;s fallback route.</p>
+		<p class="small muted">网页刷机工具会在每一步提示操作。正常按提示开关机即可完成，刷机模式是原厂引导程序的备用通道。</p>
 	</div>
 	<div class="setup-card">
-		<h2>Where the AMBE codec comes from</h2>
+		<h2>AMBE 声码器来源说明</h2>
 		<p class="muted">本页面仅包含不含 AMBE 声码器的开源固件镜像。刷机时浏览器会自动从电台备份中提取原厂声码器（或从你本地选择的宝峰原厂固件文件提取），并在本地浏览器内存中完成合并，全程不上传任何服务器。</p>
 		<p class="notice warn"><strong>提示：</strong>首次刷机前请务必保留刷机工具提供的原厂备份，以便随时恢复原厂固件。</p>
 	</div>
 	<details class="project-credits">
 		<summary>致谢与开源许可</summary>
 		<ul>
-			<li><a href="https://github.com/radiofoundry/radiofoundry">RadioFoundry</a> — the original web flasher and codeplug editor (MIT, The RadioFoundry Authors).</li>
-			<li><a href="https://github.com/tylerwatt12/Open25-DM32">Open25-DM32</a> — the firmware base (GPL-3.0).</li>
-			<li><a href="https://github.com/donttellmeimcute/DM32-nxdn-p25">DM32-nxdn-p25 (lyra XE1POC)</a> — the P25 and NXDN derivative, and this adaptation of the site.</li>
+			<li><a href="https://github.com/radiofoundry/radiofoundry">RadioFoundry</a> — 原始网页刷机与写频工具（MIT，The RadioFoundry Authors）。</li>
+			<li><a href="https://github.com/tylerwatt12/Open25-DM32">Open25-DM32</a> — 底层开源固件基础（GPL-3.0）。</li>
+			<li><a href="https://github.com/donttellmeimcute/DM32-nxdn-p25">DM32-nxdn-p25 (lyra XE1POC)</a> — P25 / NXDN 多模衍生固件及网页端适配。</li>
 		</ul>
 	</details>
 </section>
