@@ -7,13 +7,13 @@
   "git_full": "4b12cb465ce0d6f9b57101af66d6b2291e3e322b",
   "image": {
     "file": "rfoundry-dm32-zh-full-2026.12.11-4b12cb46.bin",
-    "size": 876124,
-    "sha256": "c9532cd7887169f1db8d74b38c1cd81e41e17466521ab8356aa145b888abbdf4"
+    "size": 897160,
+    "sha256": "4b77cae272f40faaa059ac313e2e3b9d17e5529a1a05b0ad9374627d63efacf6"
   },
   "ranges": [
     {
       "addr": "0x0300C000",
-      "size": 876124
+      "size": 897160
     }
   ],
   "sectors": [
@@ -37,5 +37,5 @@
   "toolchain": "csky-elf-gcc (GCC) 14.3.0",
   "variant": "zh-full",
   "off": "USB_SERIAL_REQUEST,VOICE_CAPTURE,ZONE_SHARE,NET_HTTP,NET_HTTP_GZIP,NET_WEBCTL,NET_RIGCTL,NET_APRSIS,NET_USRP,SNMP,SFR,SFR_DUALPATH_RX,SFR_CWID,HOTSPOT_SPLIT,DIAG,BACKLIGHT_TEST,LANG_IT,LANG_FR,LANG_DEFAULT_ES,LANG_DEFAULT_IT,LANG_DEFAULT_FR,VIBRATE,AIR_RAW,SATELLITE_TLE,LANG_ES",
-  "git_time": 1796972476
+  "git_time": 1796998548
 }
