@@ -2,13 +2,13 @@
   "format": "rfoundry-release/1",
   "board": "dm32",
   "board_name": "Baofeng DM-32UV",
-  "version": "2026.12.12-90991090-zh-full",
-  "git": "90991090",
-  "git_full": "90991090e763cd116ad076c257df75c3a9df39e9",
+  "version": "2026.12.12-8bd942eb-zh-full",
+  "git": "8bd942eb",
+  "git_full": "8bd942eb05475838b5060c59ff17654dd8ae7b7a",
   "image": {
-    "file": "rfoundry-dm32-zh-full-2026.12.12-90991090.bin",
+    "file": "rfoundry-dm32-zh-full-2026.12.12-8bd942eb.bin",
     "size": 899300,
-    "sha256": "6d2f23ea0213c88e1f345cf8d968dc3037444a32af6e3337259649c6271b1384"
+    "sha256": "5629449be5146ef7cbf3d5fc03dda149844ca1a83645f0ca9a0f1fe9fdee1437"
   },
   "ranges": [
     {
@@ -37,5 +37,5 @@
   "toolchain": "csky-elf-gcc (GCC) 14.3.0",
   "variant": "zh-full",
   "off": "USB_SERIAL_REQUEST,VOICE_CAPTURE,ZONE_SHARE,NET_HTTP,NET_HTTP_GZIP,NET_WEBCTL,NET_RIGCTL,NET_APRSIS,NET_USRP,SNMP,SFR,SFR_DUALPATH_RX,SFR_CWID,HOTSPOT_SPLIT,DIAG,BACKLIGHT_TEST,LANG_IT,LANG_FR,LANG_DEFAULT_ES,LANG_DEFAULT_IT,LANG_DEFAULT_FR,VIBRATE,AIR_RAW,SATELLITE_TLE,LANG_ES",
-  "git_time": 1797008474
+  "git_time": 1797017474
 }
