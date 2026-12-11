@@ -2,18 +2,18 @@
   "format": "rfoundry-release/1",
   "board": "dm32",
   "board_name": "Baofeng DM-32UV",
-  "version": "2026.12.11-d5825214-zh-full",
-  "git": "d5825214",
-  "git_full": "d5825214aa77e9c8b87871686397106a13d7bc3b",
+  "version": "2026.12.11-8fa5d665-zh-full",
+  "git": "8fa5d665",
+  "git_full": "8fa5d665bd898787da964395c9a62d4bdafa0838",
   "image": {
-    "file": "rfoundry-dm32-zh-full-2026.12.11-d5825214.bin",
-    "size": 874204,
-    "sha256": "0097420c71b03fe05941859963313d7293048e62798ee9317c1ba0332d856286"
+    "file": "rfoundry-dm32-zh-full-2026.12.11-8fa5d665.bin",
+    "size": 875384,
+    "sha256": "0a26458680f72603a8a6b77386369915bf9e2d601808a76cb81c67963344ff6d"
   },
   "ranges": [
     {
       "addr": "0x0300C000",
-      "size": 874204
+      "size": 875384
     }
   ],
   "sectors": [
@@ -37,5 +37,5 @@
   "toolchain": "csky-elf-gcc (GCC) 14.3.0",
   "variant": "zh-full",
   "off": "USB_SERIAL_REQUEST,VOICE_CAPTURE,ZONE_SHARE,NET_HTTP,NET_HTTP_GZIP,NET_WEBCTL,NET_RIGCTL,NET_APRSIS,NET_USRP,SNMP,SFR,SFR_DUALPATH_RX,SFR_CWID,HOTSPOT_SPLIT,DIAG,BACKLIGHT_TEST,LANG_IT,LANG_FR,LANG_DEFAULT_ES,LANG_DEFAULT_IT,LANG_DEFAULT_FR,VIBRATE,AIR_RAW,SATELLITE_TLE,LANG_ES",
-  "git_time": 1796950876
+  "git_time": 1796954475
 }
